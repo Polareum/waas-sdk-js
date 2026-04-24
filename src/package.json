@@ -1,0 +1,27 @@
+{
+  "name": "@polareum/waas-sdk",
+  "version": "3.0.0-beta",
+  "description": "TypeScript SDK for Polareum WAAS Server",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "prepack": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "polareum",
+    "waas",
+    "wallet-as-a-service",
+    "sdk",
+    "typescript"
+  ],
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
