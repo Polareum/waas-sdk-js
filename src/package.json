@@ -1,5 +1,6 @@
 {
   "name": "@polareum/waas-sdk",
+  "publishConfig": { "access": "public" },
   "version": "3.0.0-beta",
   "description": "TypeScript SDK for Polareum WAAS Server",
   "license": "MIT",

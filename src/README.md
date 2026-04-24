@@ -5,13 +5,13 @@
 ## Installation
 
 ```bash
-npm install @polareum/waas-sdk-js
+npm install @polareum/waas-sdk
 ```
 
 ## Basic Usage
 
 ```ts
-import { WaasClient } from '@polareum/waas-sdk-js';
+import { WaasClient } from '@polareum/waas-sdk';
 
 const options = {
   baseUrl: 'https://waas.polareum.com',
